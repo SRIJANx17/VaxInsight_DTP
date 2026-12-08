@@ -1,0 +1,53 @@
+﻿iso3,country,year,predicted_year,current_dropout_percent,predicted_dropout_percent,predicted_range_low,predicted_range_high,predicted_change_pp,high_risk_probability,risk_tier,model
+AFG,Afghanistan,2024,2025,0.0,2.19,0.0,5.65,2.19,0.0,Low,Logistic Regression
+AGO,Angola,2024,2025,10.45,12.97,8.61,17.66,2.52,0.0696,Medium,Logistic Regression
+BDI,Burundi,2024,2025,9.09,6.3,3.8,10.6,-2.79,0.0011,Low,Logistic Regression
+BFA,Burkina Faso,2024,2025,9.09,7.71,5.33,10.27,-1.38,0.004,Low,Logistic Regression
+BGD,Bangladesh,2024,2025,10.64,11.47,7.32,16.37,0.83,0.0076,Low,Logistic Regression
+BRA,Brazil,2024,2025,4.17,2.0,0.0,4.15,-2.17,0.0,Low,Logistic Regression
+CHN,China,2024,2025,1.04,2.3,0.0,5.93,1.26,0.0,Low,Logistic Regression
+CMR,Cameroon,2024,2025,36.67,34.43,30.32,38.16,-2.24,0.9993,High,Logistic Regression
+COD,Democratic Republic of the Congo,2024,2025,6.06,4.14,1.2,7.31,-1.92,0.0,Low,Logistic Regression
+EGY,Egypt,2024,2025,2.86,2.98,1.15,4.84,0.12,0.0,Low,Logistic Regression
+ETH,Ethiopia,2024,2025,16.09,16.43,10.85,22.99,0.34,0.2624,Medium,Logistic Regression
+FRA,France,2024,2025,14.06,17.44,12.28,24.27,3.38,0.3148,Medium,Logistic Regression
+GBR,United Kingdom,2024,2025,4.04,4.01,1.26,7.89,-0.03,0.0,Low,Logistic Regression
+GHA,Ghana,2024,2025,16.95,20.76,15.98,25.6,3.81,0.5486,High,Logistic Regression
+GTM,Guatemala,2024,2025,5.88,6.14,1.23,12.36,0.26,0.0003,Low,Logistic Regression
+HTI,Haiti,2024,2025,0.0,1.73,0.0,4.62,1.73,0.0,Low,Logistic Regression
+IDN,Indonesia,2024,2025,6.52,6.46,4.08,10.65,-0.06,0.0003,Low,Logistic Regression
+IND,India,2024,2025,1.35,2.27,0.22,6.75,0.92,0.0,Low,Logistic Regression
+IRQ,Iraq,2024,2025,1.39,2.99,0.35,8.22,1.6,0.0,Low,Logistic Regression
+JPN,Japan,2024,2025,1.27,3.67,1.1,8.09,2.4,0.0,Low,Logistic Regression
+KEN,Kenya,2024,2025,3.06,3.44,1.21,6.05,0.38,0.0,Low,Logistic Regression
+KHM,Cambodia,2024,2025,5.68,4.53,1.19,7.55,-1.15,0.0001,Low,Logistic Regression
+LAO,Lao People's Democratic Republic,2024,2025,20.0,18.71,14.29,25.09,-1.29,0.328,Medium,Logistic Regression
+MAR,Morocco,2024,2025,1.01,1.27,0.0,3.68,0.26,0.0,Low,Logistic Regression
+MDG,Madagascar,2024,2025,1.16,3.17,0.82,6.36,2.01,0.0,Low,Logistic Regression
+MEX,Mexico,2024,2025,15.56,12.51,7.68,17.22,-3.05,0.0128,Low,Logistic Regression
+MLI,Mali,2024,2025,2.7,2.63,0.25,5.93,-0.07,0.0,Low,Logistic Regression
+MMR,Myanmar,2024,2025,7.07,6.19,3.95,8.66,-0.88,0.0001,Low,Logistic Regression
+MOZ,Mozambique,2024,2025,0.0,2.99,0.0,9.11,2.99,0.0,Low,Logistic Regression
+MWI,Malawi,2024,2025,1.23,3.33,1.2,6.43,2.1,0.0,Low,Logistic Regression
+NER,Niger,2024,2025,1.19,3.5,1.11,6.77,2.31,0.0,Low,Logistic Regression
+NGA,Nigeria,2024,2025,1.09,1.81,0.28,4.3,0.72,0.0,Low,Logistic Regression
+NPL,Nepal,2024,2025,7.23,6.26,3.77,10.04,-0.97,0.0012,Low,Logistic Regression
+PAK,Pakistan,2024,2025,4.21,5.63,2.77,9.89,1.42,0.0001,Low,Logistic Regression
+PER,Peru,2024,2025,0.0,2.94,0.0,9.47,2.94,0.0,Low,Logistic Regression
+PHL,Philippines,2024,2025,25.29,23.2,17.76,28.52,-2.09,0.7821,High,Logistic Regression
+PNG,Papua New Guinea,2024,2025,8.22,6.02,3.77,8.96,-2.2,0.0007,Low,Logistic Regression
+RWA,Rwanda,2024,2025,24.64,26.06,20.6,31.58,1.42,0.8438,High,Logistic Regression
+SDN,Sudan,2024,2025,2.17,2.58,0.51,4.84,0.41,0.0,Low,Logistic Regression
+SEN,Senegal,2024,2025,9.38,8.08,5.69,10.98,-1.3,0.005,Low,Logistic Regression
+SOM,Somalia,2024,2025,24.24,27.91,25.32,31.37,3.67,0.9772,High,Logistic Regression
+SSD,South Sudan,2024,2025,2.7,3.0,0.73,5.96,0.3,0.0,Low,Logistic Regression
+TCD,Chad,2024,2025,3.12,3.19,0.48,7.57,0.07,0.0,Low,Logistic Regression
+THA,Thailand,2024,2025,13.19,12.41,6.99,18.01,-0.78,0.0084,Low,Logistic Regression
+TZA,United Republic of Tanzania,2024,2025,2.13,3.52,0.97,7.53,1.39,0.0,Low,Logistic Regression
+UGA,Uganda,2024,2025,18.75,13.94,8.61,19.37,-4.81,0.1653,Medium,Logistic Regression
+UKR,Ukraine,2024,2025,4.04,5.34,1.92,9.74,1.3,0.0,Low,Logistic Regression
+VNM,Viet Nam,2024,2025,9.09,6.1,3.83,8.31,-2.99,0.0002,Low,Logistic Regression
+YEM,Yemen,2024,2025,17.39,12.31,7.33,17.15,-5.08,0.0562,Medium,Logistic Regression
+ZAF,South Africa,2024,2025,4.12,3.53,0.94,6.51,-0.59,0.0,Low,Logistic Regression
+ZMB,Zambia,2024,2025,5.41,6.37,3.64,10.84,0.96,0.0011,Low,Logistic Regression
+ZWE,Zimbabwe,2024,2025,6.33,5.6,2.43,8.94,-0.73,0.0001,Low,Logistic Regression
